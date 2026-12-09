@@ -7,7 +7,7 @@
 - Enough local space for working candidates and outputs. An image-capable reviewer and a way to check narration/audio are needed for real lessons; they are not bundled. When using AI providers, configure authentication through their official apps/CLIs and never put keys in this repository.
 - These helpers work with trusted local media and a local filesystem. The sample overlay publishes via an atomic hard link: it stops if the volume does not support hard links. Verify original technical properties and full decode after any edit; a successful sample encode alone is not final QA.
 
-Clone the private repository with the GitHub URL you were given and enter its directory. Private repository access requires signing in to an authorized GitHub account through GitHub Desktop, Git Credential Manager, or an appropriately configured SSH key; do not put passwords or tokens in the URL, commands, or repository. If Git cannot authenticate, sign in through the approved Git tool on that computer and retry. Run commands below from the cloned directory. No course media is included.
+Clone the repository with its GitHub URL and enter its directory. Public repositories can be cloned over HTTPS without signing in. If you use a private fork or need to push changes, sign in to an authorized GitHub account through GitHub Desktop, Git Credential Manager, or an appropriately configured SSH key; do not put passwords or tokens in the URL, commands, or repository. Run commands below from the cloned directory. No course media is included.
 
 ## Windows PowerShell: synthetic sample
 
@@ -73,3 +73,4 @@ python tools/media_helpers.py verify (Join-Path $SourcePath 'Math/Lesson01.mp4')
 ```
 
 The box and time values are examples: change them for the specific video and inspect all edit boundaries, captions, narrative meaning and encoded output. The overlay has hard on/off timing, no object tracking or fade and is not suitable for every scene. The helper verifier supports one video stream and at most one audio stream and checks only the mechanical properties described in [verification.md](verification.md); it is not visual or listening QA. `media_helpers.py frame`, `compare`, `probe`, and `verify` have `--help`. Use an independent reviewer, compute the candidate hash, record review and deliver as shown in the demo. This CLI does not automatically enforce reviewer independence or a HOLD, so record and respect them in your local workflow before calling `review`.
+
