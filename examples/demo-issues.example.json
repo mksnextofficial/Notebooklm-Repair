@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "assessment": "complete",
+  "summary": "Synthetic four-second demonstration, examined using the generated comparison.",
+  "issues": [
+    {
+      "id": "DEMO-01",
+      "start_seconds": 1,
+      "end_seconds": 3,
+      "description": "A red square is requested over the blue field during this example window.",
+      "disposition": "fixed",
+      "resolution": "The generated candidate comparison shows the red square in the requested region at two seconds. Inspect entry and exit separately before confirming."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "assessment": "complete",
+  "summary": "Synthetic example of a reviewer’s completed issue report.",
+  "issues": [
+    {
+      "id": "VIS-01",
+      "start_seconds": 3.2,
+      "end_seconds": 4.6,
+      "description": "A label overlaps the edge of the chart.",
+      "disposition": "fixed",
+      "resolution": "Checked the candidate at the edit and its transitions. The complete label is visible."
+    },
+    {
+      "id": "AUD-01",
+      "start_seconds": 7.0,
+      "end_seconds": 7.4,
+      "description": "A short pause follows the definition.",
+      "disposition": "accepted",
+      "resolution": "The pause matches the intended pacing and leaves the narration intelligible."
+    }
+  ]
+}
