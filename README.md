@@ -7,7 +7,7 @@ This repository does **not** provide an automatic end-to-end video-repair model.
 ## Start here
 
 1. Read the [quick start](docs/quickstart.md), install Python 3.9+ and FFmpeg/FFprobe, and run the synthetic demo.
-2. Read [QA and repair](docs/workflow.md) and [verification and delivery](docs/verification.md) before using real videos.
+2. Read [QA and repair](docs/workflow.md), [evidence preparation](docs/media-preparation.md) and [verification and delivery](docs/verification.md) before using real videos.
 3. Choose roles and models using [agent coordination](docs/agents-and-models.md); see [operations and recovery](docs/operations.md) for resources and resuming.
 4. Use the [examples](docs/examples.md) and [templates](templates/) for reports and handoffs. The current user's instructions govern each job.
 

@@ -9,6 +9,8 @@ This is an agent-assisted workflow: models and people must actually inspect fram
 3. Use an existing transcript only when its source identity and timing still match. ASR is approximate, particularly for Nepali; use short chunks (for example 10–15 seconds) and compare uncertain words with the actual audio. Record whether a human or audio-capable tool listened; a transcript is not listening.
 4. For each issue record timestamp, duration, region, severity, expected learning content, actual visual, evidence path, transcript context and a concrete fix. Separate material learning/visibility defects from harmless decorative differences. Mark unclear cases for a decision. Never infer that a model watched a full video from a handful of sampled frames.
 
+For runnable FFmpeg examples to create contact sheets, detect possible black/frozen/silent intervals and extract audio, see [media-preparation.md](media-preparation.md).
+
 Typical material issues: an empty narrated illustration; a label cut off by the frame; an image of the wrong object/person; an unreadable caption; low-contrast instructional line or symbol; misspelling that changes meaning; or a scene missing during the explanation. For text, evaluate encoded stroke cores against the actual background at normal viewing size; 4.5:1 for typical small text and 3:1 for large text/instructional graphics are useful starting points. Distinguish decorative background shapes from the actual question punctuation and check local requirements. These are practical guides, not a promise of accessibility compliance.
 
 ## 2. Plan once and fix together
