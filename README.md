@@ -12,6 +12,7 @@ This repository does **not** provide an automatic end-to-end video-repair model.
 4. Use the [examples](docs/examples.md) and [templates](templates/) for reports and handoffs. The current user's instructions govern each job.
 
 For concise Nepali guidance see [README.ne.md](README.ne.md).
+Agent-specific entry points are [AGENTS.md](AGENTS.md) for shared/Codex guidance and [CLAUDE.md](CLAUDE.md) for Claude.
 
 ## Contents
 

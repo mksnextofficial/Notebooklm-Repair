@@ -7,7 +7,7 @@
 - Enough local space for working candidates and outputs. An image-capable reviewer and a way to check narration/audio are needed for real lessons; they are not bundled. When using AI providers, configure authentication through their official apps/CLIs and never put keys in this repository.
 - These helpers work with trusted local media and a local filesystem. The sample overlay publishes via an atomic hard link: it stops if the volume does not support hard links. Verify original technical properties and full decode after any edit; a successful sample encode alone is not final QA.
 
-Clone the private repository with the GitHub URL you were given and enter its directory. Run commands below from that directory. No course media is included.
+Clone the private repository with the GitHub URL you were given and enter its directory. Private repository access requires signing in to an authorized GitHub account through GitHub Desktop, Git Credential Manager, or an appropriately configured SSH key; do not put passwords or tokens in the URL, commands, or repository. If Git cannot authenticate, sign in through the approved Git tool on that computer and retry. Run commands below from the cloned directory. No course media is included.
 
 ## Windows PowerShell: synthetic sample
 
